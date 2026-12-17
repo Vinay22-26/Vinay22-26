@@ -37,7 +37,7 @@
 ## 🚀 Languages & Tools
 
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=c,java,python,javascript,typescript,kotlin,html,css,react,angular,nodejs,mongodb,mysql,postgresql,sqlite,firebase,docker,git,linux,figma,photoshop,arduino" />
+  <img src="https://skillicons.dev/icons?i=c,java,javascript,html,css,react,mongodb,mysql,postgresql,sqlite,firebase,linux,figma,photoshop,arduino" />
 </p>
 
 ---
